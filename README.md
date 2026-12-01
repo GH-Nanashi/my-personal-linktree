@@ -29,7 +29,7 @@ Design Versionでは、X、GitHub、YouTube、noteのSimple Icons SVGを `index.
 どのアイコンも外部CDNや追加パッケージには依存しません。
 
 ブランドロゴは各社の商標です。
-詳細は[X](https://about.x.com/en/who-we-are/brand-toolkit)、[GitHub](https://brand.github.com/foundations/logo)、[YouTube](https://brand.youtube/color/)、[note](https://www.help-note.com/hc/ja/articles/360000235582-%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3-%E3%83%AD%E3%82%B4%E3%83%87%E3%83%BC%E3%82%BF-%E3%82%AB%E3%83%A9%E3%83%BC)、[Twitch](https://www.twitch.tv/p/en/legal/trademark/) の最新ガイドラインを確認してください。
+詳細は[X](https://about.x.com/en/who-we-are/brand-toolkit)、[GitHub](https://brand.github.com/foundations/logo)、[YouTube](https://brand.youtube/)、[note](https://www.help-note.com/hc/ja/articles/360000235582-%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3-%E3%83%AD%E3%82%B4%E3%83%87%E3%83%BC%E3%82%BF-%E3%82%AB%E3%83%A9%E3%83%BC)、[Twitch](https://www.twitch.tv/p/en/legal/trademark/) の最新ガイドラインを確認してください。
 
 ### 構成
 
