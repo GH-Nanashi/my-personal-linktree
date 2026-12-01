@@ -1,0 +1,459 @@
+:root {
+  color-scheme: dark;
+  /* Catppuccin Mocha palette */
+  --rosewater: #f5e0dc;
+  --flamingo: #f2cdcd;
+  --pink: #f5c2e7;
+  --mauve: #cba6f7;
+  --red: #f38ba8;
+  --maroon: #eba0ac;
+  --peach: #fab387;
+  --yellow: #f9e2af;
+  --green: #a6e3a1;
+  --teal: #94e2d5;
+  --sky: #89dceb;
+  --sapphire: #74c7ec;
+  --blue: #89b4fa;
+  --lavender: #b4befe;
+  --text: #cdd6f4;
+  --subtext-1: #bac2de;
+  --subtext-0: #a6adc8;
+  --overlay-0: #6c7086;
+  --surface-0: #313244;
+  --surface-1: #45475a;
+  --surface-2: #585b70;
+  --base: #1e1e2e;
+  --mantle: #181825;
+  --crust: #11111b;
+
+  --primary: var(--mauve);
+  --secondary: var(--sapphire);
+  --tertiary: var(--pink);
+
+  /* Material role mapping for Catppuccin Mocha */
+  --page: var(--crust);
+  --surface: var(--base);
+  --surface-raised: var(--surface-0);
+  --surface-high: var(--surface-1);
+  --ink: var(--text);
+  --ink-soft: var(--subtext-1);
+  --ink-muted: var(--subtext-0);
+  --outline: var(--surface-2);
+  --accent: var(--primary);
+  --accent-pink: var(--primary);
+  --accent-blue: var(--secondary);
+  --x-logo-bg: #000;
+  --x-logo-ink: #fff;
+  --github-logo-bg: #000;
+  --github-mark-color: #fff;
+  --youtube-logo-color: #fff;
+  --youtube-logo-bg: #212121;
+  --twitch-icon-bg: #cba6f7;
+  --twitch-icon-color: #11111b;
+  --note-logo-color: #000000;
+  --note-logo-bg: #ffffff;
+  --space-1: .5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-5: 3rem;
+  --shape-small: .75rem;
+  --shape-medium: 1.5rem;
+  --shape-large: 2rem;
+  background: var(--page);
+  color: var(--ink);
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) {
+    color-scheme: light;
+    --rosewater: #dc8a78;
+    --flamingo: #dd7878;
+    --pink: #ea76cb;
+    --mauve: #8839ef;
+    --red: #d20f39;
+    --maroon: #e64553;
+    --peach: #fe640b;
+    --yellow: #df8e1d;
+    --green: #40a02b;
+    --teal: #179299;
+    --sky: #04a5e5;
+    --sapphire: #209fb5;
+    --blue: #1e66f5;
+    --lavender: #7287fd;
+    --text: #4c4f69;
+    --subtext-1: #5c5f77;
+    --subtext-0: #6c6f85;
+    --overlay-0: #9ca0b0;
+    --surface-0: #ccd0da;
+    --surface-1: #bcc0cc;
+    --surface-2: #acb0be;
+    --base: #eff1f5;
+    --mantle: #e6e9ef;
+    --crust: #dce0e8;
+    --primary: #8839ef;
+    --secondary: #209fb5;
+    --tertiary: #ea76cb;
+    --page: var(--base);
+    --surface: var(--mantle);
+    --surface-raised: var(--surface-0);
+    --surface-high: var(--surface-1);
+    --ink: var(--text);
+    --ink-soft: var(--subtext-1);
+    --ink-muted: var(--subtext-0);
+    --outline: var(--surface-2);
+    --accent: var(--primary);
+    --accent-pink: var(--primary);
+    --accent-blue: var(--secondary);
+    --x-logo-bg: #fff;
+    --x-logo-ink: #000;
+    --github-logo-bg: #fff;
+    --github-mark-color: #000;
+    --youtube-logo-color: #ff0033;
+    --youtube-logo-bg: #fff;
+    --twitch-icon-bg: #8839ef;
+    --twitch-icon-color: #fff;
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --rosewater: #f5e0dc;
+  --flamingo: #f2cdcd;
+  --pink: #f5c2e7;
+  --mauve: #cba6f7;
+  --red: #f38ba8;
+  --maroon: #eba0ac;
+  --peach: #fab387;
+  --yellow: #f9e2af;
+  --green: #a6e3a1;
+  --teal: #94e2d5;
+  --sky: #89dceb;
+  --sapphire: #74c7ec;
+  --blue: #89b4fa;
+  --lavender: #b4befe;
+  --text: #cdd6f4;
+  --subtext-1: #bac2de;
+  --subtext-0: #a6adc8;
+  --overlay-0: #6c7086;
+  --surface-0: #313244;
+  --surface-1: #45475a;
+  --surface-2: #585b70;
+  --base: #1e1e2e;
+  --mantle: #181825;
+  --crust: #11111b;
+  --primary: #cba6f7;
+  --secondary: #74c7ec;
+  --tertiary: #f5c2e7;
+  --page: var(--crust);
+  --surface: var(--base);
+  --surface-raised: var(--surface-0);
+  --surface-high: var(--surface-1);
+  --ink: var(--text);
+  --ink-soft: var(--subtext-1);
+  --ink-muted: var(--subtext-0);
+  --outline: var(--surface-2);
+  --accent: var(--primary);
+  --accent-pink: var(--primary);
+  --accent-blue: var(--secondary);
+  --x-logo-bg: #000;
+  --x-logo-ink: #fff;
+  --github-logo-bg: #000;
+  --github-mark-color: #fff;
+  --youtube-logo-color: #fff;
+  --youtube-logo-bg: #212121;
+  --twitch-icon-bg: #cba6f7;
+  --twitch-icon-color: #11111b;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --rosewater: #dc8a78;
+  --flamingo: #dd7878;
+  --pink: #ea76cb;
+  --mauve: #8839ef;
+  --red: #d20f39;
+  --maroon: #e64553;
+  --peach: #fe640b;
+  --yellow: #df8e1d;
+  --green: #40a02b;
+  --teal: #179299;
+  --sky: #04a5e5;
+  --sapphire: #209fb5;
+  --blue: #1e66f5;
+  --lavender: #7287fd;
+  --text: #4c4f69;
+  --subtext-1: #5c5f77;
+  --subtext-0: #6c6f85;
+  --overlay-0: #9ca0b0;
+  --surface-0: #ccd0da;
+  --surface-1: #bcc0cc;
+  --surface-2: #acb0be;
+  --base: #eff1f5;
+  --mantle: #e6e9ef;
+  --crust: #dce0e8;
+  --primary: #8839ef;
+  --secondary: #209fb5;
+  --tertiary: #ea76cb;
+  --page: var(--base);
+  --surface: var(--mantle);
+  --surface-raised: var(--surface-0);
+  --surface-high: var(--surface-1);
+  --ink: var(--text);
+  --ink-soft: var(--subtext-1);
+  --ink-muted: var(--subtext-0);
+  --outline: var(--surface-2);
+  --accent: var(--primary);
+  --accent-pink: var(--primary);
+  --accent-blue: var(--secondary);
+  --x-logo-bg: #fff;
+  --x-logo-ink: #000;
+  --github-logo-bg: #fff;
+  --github-mark-color: #000;
+  --youtube-logo-color: #ff0033;
+  --youtube-logo-bg: #fff;
+  --twitch-icon-bg: #8839ef;
+  --twitch-icon-color: #fff;
+  --note-logo-color: #ffffff;
+  --note-logo-bg: #000000;
+}
+
+* { box-sizing: border-box; }
+
+* { transition: color 180ms ease, background-color 180ms ease, border-color 180ms ease; }
+
+html { min-width: 320px; min-height: 100%; }
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+}
+
+.page-controls {
+  min-height: 3rem;
+  margin-bottom: .5rem;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.theme-toggle {
+  min-height: 3rem;
+  padding: .65rem .85rem;
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  border: 1px solid var(--outline);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: .8rem;
+  cursor: pointer;
+}
+.theme-toggle[hidden] { display: none; }
+.theme-toggle:hover { border-color: var(--accent); background: var(--surface-raised); }
+.theme-toggle:active { transform: scale(.98); }
+.theme-toggle-mark { color: var(--accent); font-size: 1.15rem; line-height: 1; }
+.theme-toggle:focus-visible { outline: 3px solid var(--accent-pink); outline-offset: 3px; }
+
+a { color: inherit; }
+a:focus-visible { outline: 3px solid var(--accent-pink); outline-offset: 4px; }
+
+.skip-link {
+  position: absolute;
+  z-index: 2;
+  inset: var(--space-2) auto auto var(--space-2);
+  transform: translateY(-160%);
+  padding: .75rem 1rem;
+  border-radius: var(--shape-small);
+  background: var(--accent);
+  color: var(--page);
+  font-weight: 700;
+}
+.skip-link:focus { transform: translateY(0); }
+
+.link-hub {
+  width: min(100% - 2rem, 34rem);
+  min-height: 100vh;
+  margin-inline: auto;
+  padding: 3rem 0 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  animation: appear 440ms cubic-bezier(.2, .75, .25, 1) both;
+}
+
+.portrait {
+  width: 7.5rem;
+  aspect-ratio: 1;
+  margin-bottom: 1.25rem;
+  position: relative;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+  border: 2px solid var(--accent);
+  border-radius: 42% 58% 50% 50% / 50% 44% 56% 50%;
+  background: var(--surface-raised);
+  color: var(--accent-pink);
+  box-shadow: 0 0 0 5px var(--page), 0 0 0 6px var(--outline);
+  overflow: hidden;
+  transform: rotate(-3deg);
+}
+.portrait-fallback { font-family: Georgia, serif; font-size: 3.5rem; font-style: italic; transition: opacity 180ms ease; }
+.portrait-image {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 180ms ease;
+  transform: rotate(3deg) scale(1.08);
+}
+.portrait.has-image .portrait-image { opacity: 1; }
+.portrait.has-image .portrait-fallback { opacity: 0; }
+.portrait.image-error .portrait-image { display: none; }
+
+.profile-kicker {
+  margin: 0 0 .5rem;
+  color: var(--ink-muted);
+  font-size: .78rem;
+  animation: appear 420ms 80ms both;
+}
+h1 {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+  gap: .55rem;
+  font-size: clamp(1.65rem, 6vw, 2.25rem);
+  font-weight: 650;
+  letter-spacing: -.05em;
+  line-height: 1.3;
+  animation: appear 420ms 140ms both;
+}
+h1 span { color: var(--accent); font-family: Georgia, "Times New Roman", serif; font-size: .72em; font-style: italic; font-weight: 400; letter-spacing: -.015em; }
+.bio {
+  margin: .65rem 0 0;
+  color: var(--ink-soft);
+  font-size: .9rem;
+  line-height: 1.8;
+  animation: appear 420ms 200ms both;
+}
+
+.main-links { animation: appear 440ms 300ms both; }
+.section-heading {
+  margin-bottom: .75rem;
+  padding-inline: .2rem;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+.section-heading h2 { margin: 0; font-size: 1.05rem; font-weight: 600; }
+.link-list { margin: 0; padding: 0; display: grid; gap: .75rem; list-style: none; }
+.link-item { animation: appear 420ms both; }
+.link-item:nth-child(1) { animation-delay: 410ms; }
+.link-item:nth-child(2) { animation-delay: 470ms; }
+.link-item:nth-child(3) { animation-delay: 530ms; }
+.link-item:nth-child(4) { animation-delay: 590ms; }
+.link-item:nth-child(5) { animation-delay: 650ms; }
+.link-item:nth-child(n+6) { animation-delay: 650ms; }
+.link-button {
+  min-height: 4rem;
+  padding: .875rem 1.125rem;
+  display: flex;
+  align-items: center;
+  gap: .875rem;
+  justify-content: flex-start;
+  border: 1px solid var(--outline);
+  border-radius: var(--shape-medium) var(--shape-medium) var(--shape-small) var(--shape-medium);
+  background: var(--surface);
+  text-decoration: none;
+  transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease, transform 160ms ease;
+}
+.link-button:hover { transform: translateY(-2px); border-color: var(--accent); background: var(--surface-raised); }
+.link-button:active { transform: scale(.99); }
+.link-icon-frame {
+  width: 3rem;
+  height: 3rem;
+  flex: 0 0 3rem;
+  display: grid;
+  place-items: center;
+  border-radius: .75rem;
+}
+.link-icon-slot { display: grid; place-items: center; }
+.link-icon { width: 1.25rem; height: 1.25rem; display: block; fill: currentColor; }
+.link-icon-image { width: 1.5rem; height: 1.5rem; display: block; object-fit: contain; }
+.link-icon--generic { width: auto; height: auto; fill: none; font-size: .9rem; font-weight: 700; letter-spacing: .02em; line-height: 1; }
+.link-icon--x { width: 1rem; height: 1rem; color: var(--x-logo-ink); }
+.link-icon-frame--x { background: var(--x-logo-bg); }
+.link-icon--github { color: var(--github-mark-color); }
+.link-icon-frame--github { background: var(--github-logo-bg); }
+.link-icon--youtube { width: 1.5rem; height: 1.5rem; color: var(--youtube-logo-color); }
+.link-icon-frame--youtube { background: var(--youtube-logo-bg); }
+.link-icon-frame--note { background: var(--note-logo-color); color: var(--note-logo-bg); }
+.link-icon--live-tv { color: var(--twitch-icon-color); }
+.link-icon-frame--live-tv { background: var(--twitch-icon-bg); }
+.link-icon-frame--generic { background: var(--surface-raised); color: var(--accent); }
+.link-title { font-size: 1rem; font-weight: 600; }
+.link-copy { min-width: 0; display: grid; gap: .15rem; }
+.link-account { color: var(--ink-muted); font-size: .76rem; font-weight: 500; line-height: 1.35; overflow-wrap: anywhere; }
+
+.footer {
+  margin-top: auto;
+  padding-top: 2.5rem;
+  display: grid;
+  justify-items: center;
+  gap: .85rem;
+  color: var(--ink-muted);
+  font-size: .78rem;
+  text-align: center;
+  animation: appear 420ms 420ms both;
+}
+.footer p { margin: 0; }
+.footer p a { color: var(--accent); text-underline-offset: .2em; }
+.minimal-link { min-height: 2.75rem; padding: .65rem .9rem; display: inline-flex; align-items: center; gap: .5rem; border: 1px solid var(--outline); border-radius: 999px; color: var(--ink-soft); text-decoration: none; transition: background-color 150ms ease, color 150ms ease; }
+.minimal-link:hover { background: var(--surface-raised); color: var(--ink); }
+.minimal-link span { color: var(--accent); }
+.footer small { font-size: .68rem; letter-spacing: .03em; }
+.footer small span { padding-inline: .25rem; color: var(--accent); }
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(.5rem); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (min-width: 600px) {
+  .link-hub { width: min(100% - 3rem, 34rem); padding-top: 4rem; padding-bottom: 2.5rem; }
+  .portrait { width: 8.5rem; margin-bottom: 1.5rem; }
+  .bio { font-size: .95rem; }
+  .link-button { min-height: 4.25rem; padding-inline: 1.25rem; }
+}
+
+@media (min-width: 840px) {
+  .link-hub { width: min(100% - 4rem, 36rem); }
+  .profile { max-width: 32rem; margin-inline: auto; }
+  .main-links { width: 100%; }
+}
+
+@media (min-width: 1024px) {
+  .link-hub { padding-top: 3.5rem; padding-bottom: 2rem; }
+  .portrait { width: 8rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
